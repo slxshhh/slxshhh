@@ -9,7 +9,7 @@
   <a href="mailto:gian.lucca1964@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="cv/CV-Gian-Lucca-Panzone-BlueTeam.pdf">
+  <a href="cv/CV-Gian-Lucca-2026.pdf">
     <img src="https://img.shields.io/badge/Currículo-000000?style=for-the-badge&logo=read-the-docs&logoColor=white" />
   </a>
 </p>
